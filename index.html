@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Canciones</title>
+
+   
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <h1>Registro de Canciones</h1>
+
+    <form id="formulario">
+
+        <div class="campo">
+            <label for="cancion">Nombre de la cancion:</label>
+            <input type="text" id="cancion" placeholder="Ej. Bohemian Rhapsody">
+            <span class="mensaje-error" id="error-cancion">El nombre es obligatorio (minimo 2 caracteres)</span>
+        </div>
+
+        <div class="campo">
+            <label for="artista">Artista:</label>
+            <input type="text" id="artista" placeholder="Ej. Queen">
+            <span class="mensaje-error" id="error-artista">El artista es obligatorio (minimo 2 caracteres)</span>
+        </div>
+
+        <div class="campo">
+            <label for="comentario">Comentario:</label>
+            <textarea id="comentario" placeholder="Por que te gusta esta cancion..."></textarea>
+            <span class="mensaje-error" id="error-comentario">El comentario es obligatorio (minimo 10 caracteres)</span>
+        </div>
+
+        <div class="campo">
+            <label>Genero musical:</label>
+            <label><input type="radio" name="genero" value="Pop"> Pop</label>
+            <label><input type="radio" name="genero" value="Rock"> Rock</label>
+            <label><input type="radio" name="genero" value="Hip-Hop"> Hip-Hop</label>
+            <label><input type="radio" name="genero" value="Electronica"> Electronica</label>
+            <span class="mensaje-error" id="error-genero">Selecciona un genero</span>
+        </div>
+
+        <div class="campo">
+            <label for="calificacion">Calificacion:</label>
+            <select id="calificacion">
+                <option value="">-- Selecciona --</option>
+                <option value="Mala">Mala</option>
+                <option value="Regular">Regular</option>
+                <option value="Buena">Buena</option>
+                <option value="Muy buena">Muy buena</option>
+                <option value="Excelente">Excelente</option>
+            </select>
+            <span class="mensaje-error" id="error-calificacion">Selecciona una calificacion</span>
+        </div>
+
+        <div class="campo">
+            <label>
+                <input type="checkbox" id="confirmar">
+                Confirmo que esta es una de mis canciones favoritas
+            </label>
+            <span class="mensaje-error" id="error-confirmar">Debes marcar esta casilla</span>
+        </div>
+
+        <!-- Botones -->
+        <button type="button" id="btnLimpiar">Limpiar</button>
+        <button type="submit">Registrar</button>
+
+    </form>
+
+
+ 
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Cancion</th>
+                <th>Artista</th>
+                <th>Genero</th>
+                <th>Calificacion</th>
+                <th>Comentario</th>
+            </tr>
+        </thead>
+        <tbody id="cuerpoTabla">
+        </tbody>
+    </table>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

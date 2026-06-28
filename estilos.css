@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.campo {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+input[type="text"],
+textarea,
+select {
+    width: 300px;
+    padding: 6px;
+    font-size: 14px;
+}
+
+textarea {
+    height: 80px;
+}
+
+.con-error {
+    border: 2px solid red;
+    background-color: #ffe5e5;
+}
+
+.mensaje-error {
+    color: red;
+    font-size: 12px;
+    margin-top: 3px;
+    display: none;
+}
+
+
+.mensaje-error.visible {
+    display: block;
+}
+
+
+table {
+    border-collapse: collapse;
+    margin-top: 30px;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #ddd;
+}
